@@ -1,68 +1,46 @@
-# Hi, I’m Nathan 👋
+# Hi, I'm Nathan 👋
 
-I’m a **computer science student** and **website developer** focused on building reliable, polished web experiences. Most of my hands-on work is in **WordPress + WooCommerce**, and I also spend a lot of time learning and researching **machine learning / AI**, especially in areas involving video and real-time systems.
+I'm a CS student at Lawrence Tech and I run a small web dev shop called Gamache Technology Solutions. Most of my paid work is WordPress and WooCommerce, and outside of that I spend a lot of time on ML research and keeping my homelab alive.
 
----
+## Web development
 
-## What I do
+This is where I spend most of my hours. I build and maintain WooCommerce stores for real businesses, which means the work is less "pretty landing page" and more "why is the cart total wrong when someone adds a bundle with a variable product on sale." A lot of it is debugging — tracking down a dead PayPal script that's killing bundle JS, figuring out why UPS is returning weird shipping rates, fixing template overrides that haven't been updated in four major WooCommerce versions.
 
-### 🌐 Web Development (primary focus)
-- Build and customize **WordPress + WooCommerce** sites for real production use
-- Develop **custom plugins**, **ACF blocks**, and WooCommerce extensions (product logic, pricing, checkout fields, REST endpoints)
-- Improve performance and maintainability (caching, query tuning, cleanup/refactors)
-- Implement practical security hardening (headers/CSP, bot mitigation, server rules)
+The stuff I build from scratch tends to be:
 
-### 🤖 Machine Learning / AI (research + learning)
-- Explore **multimodal ML** (video, audio, motion/pose features) with an interest in **real-time inference**
-- Work on a senior project related to **violence anticipation** in streaming video (predicting risk before events occur)
-- Enjoy the full pipeline: dataset handling, training, evaluation, and deployment considerations
+- Custom plugins for specific client workflows (HubSpot sync, dynamic product filters, kit/bundle logic)
+- ACF-powered Gutenberg blocks that editors can actually use without breaking the layout
+- Performance work — caching, deferred CSS, font loading, cleaning up JS that's blocking render
+- Integrations with third-party services (shipping, inventory, CRM, payment)
 
-### 🖥️ Systems / Homelab (for fun + skill-building)
-- Run servers, backups, and monitoring workflows
-- Manage and optimize game servers (performance tuning, automation, reliability)
+I care a lot about leaving sites in better shape than I found them. Most WordPress codebases I inherit have accumulated years of "temporary" fixes, and part of the job is quietly undoing that without breaking anything in production.
 
----
+## Machine learning
 
-## Current interests
-- Building scalable, maintainable **WooCommerce tooling** that reduces manual admin work
-- Improving ML workflows for speed and evaluation quality (latency, robustness, reproducibility)
-- Strengthening my DevOps fundamentals: logging, monitoring, deployments
+My senior project is on violence anticipation in streaming video — predicting risk a few seconds before something happens rather than classifying it after the fact. I'm working with the XD-Violence dataset, transformer-based architectures, and custom streaming evaluation metrics (since most benchmarks assume you have the whole clip, which defeats the point). Anticipation is a harder framing than detection, and the evaluation side has been surprisingly interesting.
 
----
+I also co-authored a paper on process and outcome reward modeling for reasoning in small language models — using a larger teacher model to train 1.5B-parameter reward models. Mostly taught me how finicky reward modeling is and how much variance there is between runs.
+
+What I actually enjoy: the full pipeline. Dataset handling, training loops, evaluation design, and thinking about what it takes to run any of this in production with real latency constraints.
+
+## Homelab and systems
+
+I run a few servers for backups, monitoring, and game servers for friends. It's a low-stakes way to practice the infra stuff I don't get to do much in WordPress land — Linux administration, networking, automation, keeping services up without babysitting them.
 
 ## Tech I use
 
-**Web:** PHP • JavaScript/TypeScript • WordPress • WooCommerce • ACF • REST APIs • SQL  
-**ML/Data:** Python • PyTorch • NumPy • video/data pipelines  
-**Infra:** Linux • web servers • Cloudflare-style setups • backups/automation
+**Web:** PHP, JavaScript/TypeScript, WordPress, WooCommerce, ACF, Gutenberg, REST APIs, SQL, WP Rocket, Cloudflare  
+**ML:** Python, PyTorch, NumPy, Pandas, transformers, standard video/data pipeline stuff  
+**Infra:** Linux, Nginx/Apache, Cloudflare, cron, rsync, Docker when it earns its place
 
----
+## What I'm working on improving
 
-## Projects (high level)
-> Repos vary, but these categories cover the kind of work I build most often:
+- Writing cleaner architectures without overengineering — it's easy to reach for patterns that don't pay off at the scale I actually work at
+- Getting ML models out of notebooks and into things that run fast and reliably in production
+- Systems fundamentals: networking, observability, deployments that aren't scary
 
-- **WooCommerce Customization & Automation**  
-  Custom product behavior, pricing logic, checkout/admin enhancements, and integrations.
+## Say hi
 
-- **WordPress Blocks & Components**  
-  Editor-friendly ACF blocks (tabs/accordions/layout components) designed to be reusable and stable.
-
-- **Multimodal ML Research (Video + Real-Time Focus)**  
-  End-to-end training/evaluation work for anticipating events in streaming video with real deployment constraints.
-
-- **Homelab Automation & Reliability**  
-  Scripts/tools for backups, monitoring, and keeping services running smoothly.
-
----
-
-## What I’m working on improving
-- Writing cleaner architectures and better abstractions (without overengineering)
-- ML deployment skills (speed, reliability, and “works outside the notebook”)
-- Systems knowledge: performance, networking, and infrastructure best practices
-
----
-
-## Let’s connect 📫
 - Portfolio: https://www.nathangamache.com/
-- LinkedIn: https://www.linkedin.com/in/nathan-gamache-3276a2292
-- Email: [nathanpaulgamache@gmail.com](mailto:nathanpaulgamache@gmail.com)
+- LinkedIn: https://www.linkedin.com/in/nathan-p-gamache/
+- Email: nathanpaulgamache@gmail.com
