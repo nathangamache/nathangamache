@@ -1,10 +1,10 @@
 # Hi, I'm Nathan 👋
 
-I'm a CS student at Lawrence Tech and a WordPress developer at [Perfect Afternoon](https://perfectafternoon.com), and I run a small web dev shop of my own called Gamache Technology Solutions. Most of my paid work is WordPress and WooCommerce. Outside of that I spend a lot of time on ML research and keeping my homelab alive.
+I have a CS degree (AI concentration) from Lawrence Tech, class of December 2026. I'm the lead developer at [Perfect Afternoon](https://www.perfectafternoon.com/), and I run a small web dev shop of my own called [Gamache Technology Solutions](https://www.gamachetechnologysolutions.com/). Most of my paid work is WordPress and WooCommerce. Outside of that I spend a lot of time on ML research and keeping my homelab alive.
 
 ## Web development
 
-This is where I spend most of my hours. I've been at Perfect Afternoon since 2022, an agency that looks after 150+ client sites, and through Gamache Technology Solutions I take on clients of my own, like SJD Taxi, where I replaced a 2015 booking system with a plugin I wrote from scratch.
+This is where I spend most of my hours. I've been at Perfect Afternoon since 2022, starting as a WordPress developer and leading development since March 2026. Across the agency that's 260+ active websites for 100+ clients. Through Gamache Technology Solutions I take on clients of my own, like SJD Taxi, where I took over an unfinished replacement for their 2015 booking system and turned it into a working one: a central booking hub, booking plugins that install on any site, and HubSpot sync.
 
 I build and maintain WooCommerce stores for real businesses, which means the work is less "pretty landing page" and more "why is the cart total wrong when someone adds a bundle with a variable product on sale." A lot of it is debugging: tracking down a dead PayPal script that's killing bundle JS, figuring out why UPS is returning weird shipping rates, fixing template overrides that haven't been updated in four major WooCommerce versions.
 
@@ -17,17 +17,19 @@ The stuff I build from scratch tends to be:
 
 I care a lot about leaving sites in better shape than I found them. Most WordPress codebases I inherit have years of "temporary" fixes piled up, and part of the job is quietly undoing them without breaking anything in production.
 
+As lead developer I've also focused on taking manual work off the team, mostly with PANoodle, an AI operations platform I built that connects Claude or ChatGPT to 1,300+ tools over MCP, with a memory for every client site.
+
 ## Machine learning
 
-My senior project is on violence anticipation in streaming video: predicting risk a few seconds before something happens instead of classifying it after the fact. I'm working with the XD-Violence dataset, transformer-based architectures, and custom streaming evaluation metrics, since most benchmarks assume you have the whole clip, which defeats the point. Anticipation is a harder framing than detection, and the evaluation side has been surprisingly interesting.
+My senior capstone was on violence anticipation in streaming video: warning before something happens instead of classifying it after the fact, scored second by second on only what the model has seen so far, since most benchmarks assume you have the whole clip, which defeats the point. I finished it in May 2026 and rebuilt the evaluation that October on 7,604 videos from UCF-Crime, XD-Violence and UBI-Fights. On held-out footage it warned 30+ seconds ahead for 23% of fights at under one false alarm an hour, against 4% for a baseline that never sees the video. Anticipation turned out to be a much harder framing than detection, and the evaluation side was the most interesting part.
 
-I also co-authored a paper on process and outcome reward modeling for reasoning in small language models, using a larger teacher model to train 1.5B-parameter reward models. It mostly taught me how finicky reward modeling is and how much variance there is between runs.
+I also co-authored a paper on process and outcome reward modeling for reasoning in small language models, using a larger teacher model to label data for 1.5B-parameter reward models. It mostly taught me how finicky reward modeling is and how much variance there is between runs.
 
 What I actually enjoy is the full pipeline: dataset handling, training loops, evaluation design, and thinking about what it takes to run any of this in production with real latency constraints.
 
 ## Homelab and systems
 
-I run a few servers for backups, monitoring, and game servers for friends. It's a low-stakes way to practice the infra work I don't get much of in WordPress land: Linux administration, networking, automation, and keeping services up without babysitting them.
+I run a small server rack at home: a web server, a game server and a NAS, with daily backups. It hosts my portfolio and game servers for friends. It's a low-stakes way to practice the infra work I don't get much of in WordPress land: Linux administration, networking, automation, and keeping services up without babysitting them.
 
 ## Tech I use
 
@@ -43,7 +45,8 @@ I run a few servers for backups, monitoring, and game servers for friends. It's 
 
 ## Selected work
 
-- [SJD Taxi booking platform](https://www.nathangamache.com/projects/sjd-taxi/): a custom WordPress booking plugin that replaced a 2015 system
+- [PANoodle](https://www.nathangamache.com/projects/panoodle/): the AI operations platform I built for Perfect Afternoon
+- [SJD Taxi booking platform](https://www.nathangamache.com/projects/sjd-taxi/): an unfinished booking system replacement, rebuilt into one booking hub for four sites
 - [Streaming violence anticipation](https://www.nathangamache.com/projects/capstone/): my senior capstone
 - [Everything else](https://www.nathangamache.com/projects/)
 
